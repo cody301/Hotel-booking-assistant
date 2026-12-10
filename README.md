@@ -52,3 +52,27 @@ This project provided practical experience in workflow automation, API integrati
 **Completed – Version 1.1**
 
 Built as a practical automation project to explore real-world workflow integration.
+
+
+## 📸 Project Screenshots
+
+### 1. n8n Workflow
+![Workflow Overview](screenshots/Hotel_Booking_Agent_Workflow.png)
+
+### 2. Workflow Execution
+![Workflow Execution](screenshots/Hotel_Booking_Agent_Workflow_execution.png)
+
+### 3. Hotel Search Results
+![Search Result 1](<screenshots/Hotel_Search_Results(1).png>)
+
+![Search Result 2](<screenshots/Hotel_Search_Results(2).png>)
+
+![Search Result 3](<screenshots/Hotel_Search_Results(3).png>)
+
+### 4. Google Sheets Database
+![Database 1](<screenshots/Google_sheets_database(1).png>)
+
+![Database 2](<screenshots/Google_sheets_database(2).png>)
+
+![Database 3](<screenshots/Google_sheets_database(3).png>)
+
